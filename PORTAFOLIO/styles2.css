@@ -1,0 +1,87 @@
+body {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    margin: 0;
+    padding: 0;
+    background-color: rgb(230, 230, 230);
+}
+
+/* NAV */
+nav {
+    background-color: rgb(80, 120, 160);
+    padding: 10px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    margin: 0 15px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: rgb(255, 220, 150);
+}
+
+/* MAIN */
+main {
+    padding: 30px;
+}
+
+/* CONTENEDOR */
+.contenedor-principal {
+    max-width: 800px;
+    margin: auto;
+}
+
+/* CUADROS */
+.cuadro {
+    background-color: white;
+    padding: 20px;
+    margin: 20px 0;
+    border-radius: 8px;
+}
+
+/* FORM */
+input, textarea {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+    border: 1px solid rgb(180, 180, 180);
+    border-radius: 5px;
+}
+
+/* BOTÓN */
+button {
+    background-color: rgb(60, 90, 120);
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: rgb(80, 120, 160);
+}
+
+/* TEXTO */
+h1, h3 {
+    color: rgb(60, 90, 120);
+}
+
+/* LÍNEAS */
+hr {
+    border: none;
+    height: 1px;
+    background-color: rgb(200, 200, 200);
+    margin-top: 10px;
+}
+
+/* FOOTER */
+footer {
+    background-color: rgb(60, 90, 120);
+    color: white;
+    text-align: center;
+    padding: 10px;
+}

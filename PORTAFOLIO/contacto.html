@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Contacto</title>
+    <link rel="stylesheet" href="styles2.css">
+</head>
+
+<body>
+
+    <nav class="menu">
+        <a href="index.html">Inicio</a>
+        <a href="SobreMi.html">Sobre Mi</a>
+        <a href="Proyectos.html">Proyectos</a>
+        <a href="Herramientas.html">Herramientas</a>
+        <a href="contacto.html">Contacto</a>
+    </nav>
+
+    <main>
+
+        <section class="contenedor-principal">
+
+            <h1>Envíame un mensaje</h1>
+
+            <div class="cuadro ancho">
+
+                <form>
+
+                    <h3>Información personal</h3>
+
+                    <div class="bloque-texto">
+                        <label for="nombre">Nombre</label><br>
+                        <input type="text" id="nombre" name="nombre" placeholder="Ej: Juan Pablo">
+                        <hr>
+                    </div>
+
+                    <div class="bloque-texto">
+                        <label for="apellido">Apellido</label><br>
+                        <input type="text" id="apellido" name="apellido" placeholder="Ej: Guerrero">
+                        <hr>
+                    </div>
+
+                    <div class="bloque-texto">
+                        <label for="email">Email</label><br>
+                        <input type="email" id="email" name="email" placeholder="Tu correo">
+                        <hr>
+                    </div>
+
+                    <h3>Mensaje</h3>
+
+                    <div class="bloque-texto">
+                        <label for="mensaje">Escribe tu mensaje</label><br>
+                        <textarea id="mensaje" name="mensaje"></textarea>
+                        <hr>
+                    </div>
+
+                    <h3>Detalles adicionales</h3>
+
+                    <div class="bloque-texto">
+                        <p>Motivo del mensaje:</p>
+
+                        <input type="checkbox" id="trabajo" name="motivo" value="trabajo">
+                        <label for="trabajo">Busco trabajar contigo</label><br>
+
+                        <input type="checkbox" id="duda" name="motivo" value="duda">
+                        <label for="duda">Tengo una pregunta</label>
+
+                        <hr>
+                    </div>
+
+                    <div class="bloque-texto">
+                        <p>Género:</p>
+
+                        <input type="radio" id="hombre" name="genero" value="hombre">
+                        <label for="hombre">Hombre</label><br>
+
+                        <input type="radio" id="mujer" name="genero" value="mujer">
+                        <label for="mujer">Mujer</label><br>
+
+                        <input type="radio" id="otro" name="genero" value="otro">
+                        <label for="otro">Otro</label><br>
+
+                        <input type="radio" id="nc" name="genero" value="nc">
+                        <label for="nc">Prefiero no contestar</label>
+
+                        <hr>
+                    </div>
+
+                    <div class="bloque-texto">
+                        <label for="archivo">Adjuntar archivo</label><br>
+                        <input type="file" id="archivo" name="archivo">
+                        <hr>
+                    </div>
+
+                    <div class="bloque-texto">
+                        <label for="fecha">Fecha</label><br>
+                        <input type="date" id="fecha" name="fecha">
+                        <hr>
+                    </div>
+
+                    <button type="submit">Enviar</button>
+
+                </form>
+
+            </div>
+
+            <div class="cuadro">
+                <a href="index.html">← Volver al inicio</a>
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Juan Pablo Guerrero</p>
+    </footer>
+
+</body>
+</html>
